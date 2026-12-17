@@ -1,2 +1,3 @@
 - 2026-12-13: dependency refresh, no functional changes
 - 2026-12-15: dependency refresh, no functional changes
+- 2026-12-17: dependency refresh, no functional changes
